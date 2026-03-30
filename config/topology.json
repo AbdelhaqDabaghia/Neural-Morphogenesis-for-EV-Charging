@@ -1,0 +1,21 @@
+{
+  "topology": "shared_transformer",
+  "transformer_limit_kw": 44.0,
+  "diffusion": {
+    "D_u": 0.3,
+    "D_v": 0.1
+  },
+  "reaction": {
+    "a": 0.6,
+    "epsilon": 0.2,
+    "gamma": 0.5,
+    "signal_prix_base": 0.1
+  },
+  "chargers": {
+    "charger-001": {"neighbors": ["charger-002", "charger-003"], "feeder": "F1", "max_power_kw": 11.0},
+    "charger-002": {"neighbors": ["charger-001", "charger-003"], "feeder": "F1", "max_power_kw": 7.4},
+    "charger-003": {"neighbors": ["charger-001", "charger-002", "charger-004"], "feeder": "F1", "max_power_kw": 11.0},
+    "charger-004": {"neighbors": ["charger-003", "charger-005"], "feeder": "F2", "max_power_kw": 7.4},
+    "charger-005": {"neighbors": ["charger-004"], "feeder": "F2", "max_power_kw": 11.0}
+  }
+}
